@@ -1,0 +1,190 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Bahnschrift", sans-serif;
+}
+
+body {
+    background-color: rgb(255, 246, 235);
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.login-page {
+    background-color: #fff;
+    border: 1px solid silver;
+    margin-top: 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px 20px;
+    width: 300px;
+    border-radius: 7px;
+    box-shadow: 4px 4px 7px #979797;
+}
+
+.login-page h3 {
+    padding: 0 0 10px 0;
+}
+.login-page p {
+    font-size: 12px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid silver;
+    color: rgb(137, 137, 137);
+}
+
+
+.credentials {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+}
+
+.input:nth-of-type(1) > label {
+    margin-top: 5px;
+}
+
+.input {
+    margin: 7px 0;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    position: relative;
+}
+
+.input label {
+    padding-bottom: 5px;
+    padding-left: 3px;
+    color: rgba(26, 26, 26, 0.842);
+}
+
+.input input {
+    padding: 5px 30px;
+    outline: none;
+    border: 2px solid rgb(208, 208, 208);
+    width: 100%;
+    border-radius: 5px;
+}
+
+.input img {
+    width: 17px;
+    height: 17px;
+    position: absolute;
+    left: 7px;
+}
+.input:nth-of-type(1) img {
+    top: 36px;
+}
+.input:nth-of-type(2) img {
+    top: 31px;
+}
+
+.input input:focus {
+    box-shadow: 1px 1px 4px rgb(255, 96, 123), -1px -1px 4px rgb(255, 96, 123);
+    /* border-color: rgb(255, 96, 123); */
+    border: 1px solid silver;
+    font-family: "Bahnschrift", sans-serif;
+    font-size: .9em;
+}
+
+.alternatives {
+    /* border: 1px solid red; */
+    margin: 15px 0 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.divider {
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin-bottom: 10px;
+}
+
+.divider p {
+    padding: 0 5px;
+    font-size: 9px;
+    font-weight: 600;
+    border-bottom: none;
+}
+
+.line1 {
+    flex-grow: 1;
+    background-color: silver;
+    height: 1px;
+}
+
+button {
+    color: rgba(26, 26, 26, 0.842);
+    margin: 6px 0;
+    padding: 3px;
+    background-color: #fff;
+    /* border: 2px solid rgb(208, 167, 174); */
+    border: 2px solid silver;
+    border-radius: 5px;
+}
+
+button:hover {
+    border-color: rgb(252, 69, 99);
+    transition: all .1s;
+    cursor: pointer;
+}
+button img {
+    width: 17px;
+    height: 17px;
+    margin-right: 10px;
+    transform: translateY(3px);
+}
+button:nth-of-type(1) img {
+    margin-right: 9px;
+}
+
+.alternatives button:nth-of-type(1) a {
+    text-decoration: none;
+    margin-right: 16px;
+    color: rgb(83, 83, 83);
+}
+
+input[value="Sign in"] {
+    padding: 6px 0;
+    border: none;
+    background-color: pink;
+    margin-top: 7px;
+    border-radius: 5px;
+}
+
+input[value="Sign in"]:hover {
+    cursor: pointer;
+    background-color: rgb(255, 96, 123);
+    color: #fff;
+    transition: all .1s;
+}
+
+input[value="Sign in"]:active {
+    background-color: #d9d9d9;
+    transition: all .07s;
+}
+
+.sign-up {
+    margin-top: 5px;
+    font-size: 13px;
+    padding: 5px 0;
+}
+
+.sign-up a {
+    text-decoration: none;
+    color: rgb(237, 87, 112);
+}
+
+.sign-up a:hover {
+    text-decoration: underline;
+    color: pink;
+}
+

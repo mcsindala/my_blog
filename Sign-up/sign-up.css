@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color1: #f0f0f0;
+    --bg-color2: rgb(255, 233, 233);
+    --primary-color: #f67777;
+    --basefont: "Poppins", sans-serif;
+    --base-color1: #fff;
+    --base-color2: #333;
+    --viewing-border: 2px solid red;
+}
+
+body {
+    background-color: var(--bg-color1);
+    display: flex;
+    justify-content: center;
+}
+
+.sign-up {
+    border-radius: 10px;
+    width: 35%;
+    margin-top: 50px;
+    font-family: var(--basefont);
+    padding: 20px 20px 0 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--basefont);
+    background-color: var(--bg-color2);
+    box-shadow: 4px 4px 7px #979797, -4px -4px 7px #979797;
+}
+
+.sign-up .title {
+    /* border: 1px solid red; */
+    width: 100%;
+    display: inline-flex;
+    justify-content: center;
+    padding: 0 0 10px 0;
+    border-bottom: 1px solid rgb(255, 107, 107);
+    font-family: var(--basefont);
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    font-family: var(--basefont);
+    margin: 20px 0;
+    padding: 0 10px;
+}
+
+.names {
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.input-grp1 {
+    /* border: var(--viewing-border); */
+    margin: 0 0 13px 0;
+}
+.input-grp1 input {
+    width: 100%;
+}
+
+form .input-grp1 label {
+    /* border: var(--viewing-border); */
+    padding: 5px 0 0 5px;
+    font-size: .9em;
+    margin: 5px 0 3px 0;
+}
+
+form .input-grp1 input {
+    padding: 5px 15px;
+    border: none;
+    border-radius: 7px;
+    font-family: var(--basefont);
+    background-color: rgb(246, 246, 246);
+    border: 1px solid silver;
+    font-size: .9em;
+    margin-top: 5px;
+}
+form .input-grp1 input:focus {
+    outline: none;
+    box-shadow: 1px 1px 4px rgb(255, 96, 123), -1px -1px 4px rgb(255, 96, 123);
+    background-color: #fff;
+}
+
+
+select[id="content"] {
+    width: 130px;
+    margin-left: 10px;
+    padding: 5px 15px;
+    border: 1px solid silver;
+    border-radius: 7px;
+    font-family: var(--basefont);
+    font-size: .9em;
+    background-color: rgb(246, 246, 246);
+}
+select[id="content"]:focus {
+    outline: none;
+}
+
+form p {
+    text-align: center;
+    font-size: .9em;
+    padding: 10px 0 0 0;
+    margin-top: 10px;
+}
+
+form button {
+    width: 70%;
+    align-self: center;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 50px;
+    background-color: var(--primary-color);
+    color: var(--base-color1);
+    font-family: var(--basefont);
+    font-size: 1em;
+    font-weight: 500;
+    margin-top: 20px;
+    transition: all .1s ease;
+}
+
+form button:hover {
+    cursor: pointer;
+    background-color: #ff4d4d;
+}
+
+.gender-sec {
+    display: flex;
+    flex-direction: column;
+    /* border: var(--viewing-border); */
+    margin: 5px 0 15px 0;
+    padding: 0;
+    justify-content: center;
+}
+.gender-sec input:nth-of-type(2) {
+    margin-left: 15px;
+}
+
+.select {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    /* border: var(--viewing-border); */
+}
+
+.gender-sec label, .select {
+    padding: 5px 3px;
+}
+
+.select label {
+    margin-left: 2px;
+    border: var(--viewing-border);
+    padding: 0;
+}
+
+form p a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 500;
+    transition: all .1s ease;
+}
+form p a:hover {
+    color: var(--base-color2);
+    text-decoration: underline;
+}
+
+.names .input-grp1 {
+    flex-grow: 1;
+}
+
+form span {
+    color: red;
+    font-size: .8em;
+    margin-left: 5px;
+}
+
+/* form .input-grp1 input.invalid-input {
+    padding: 5px 15px;
+    border: none;
+    border-radius: 7px;
+    font-family: var(--basefont);
+    background-color: rgb(246, 246, 246);
+    border: 1px solid red;
+    font-size: .9em;
+    margin-top: 5px;
+} */
+
+/* .invalid-input {
+    padding: 5px 15px;
+    border: none;
+    border-radius: 7px;
+    font-family: var(--basefont);
+    background-color: rgb(246, 246, 246);
+    
+    border: 1px solid red;
+    font-size: .9em;
+    margin-top: 5px;
+} */

@@ -1,0 +1,1137 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 3px 5px #444;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding: 10px 40px;
+    background-color: rgba(49, 14, 65, 0.152);
+    backdrop-filter: blur(10px);
+    color: white;
+    z-index: 1;
+}
+
+header h2 img {
+    width: 50px;
+    height: 47px;
+}
+
+header .quick-links {
+    margin-right: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 20px;
+    width: 50px;
+    height: 50px;
+}
+header .quick-links a {
+    transition: all .3s ease;
+}
+header .quick-links a:hover {
+    transform: translateY(-5px);
+}
+header .quick-links a img {
+    width: 30px;
+    height: 30px;
+}
+
+header h2 {
+    color: #666;
+    font-size: 35px;
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    margin-bottom: 0;
+    display: flex;
+    gap: 20px;
+    align-items: end;
+}
+
+header nav {
+    display: flex;
+    gap: 30px;
+    transition: all .3s ease;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 1.3em;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+    display: inline-block;
+}
+
+header nav a:hover {
+    color: rgb(248, 129, 78);
+    transition: color 0.3s ease;
+}
+
+header nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    background-color: rgb(248, 129, 78);
+    left: 0;
+    bottom: -4px;
+}
+
+header nav a:hover::after {
+    width: 100%;
+    transition: width 0.4s ease;
+}
+
+
+main {
+    margin-top: 70px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main section.intro {
+    background-color: rgba(2, 11, 33, 0.891);
+    position: relative;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+main section.intro h1 {
+    padding: 20px 0;
+}
+
+section.intro .welcome {
+    width: 60%;
+    margin-right: 20px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-left: 40px;
+}
+section.intro .welcome h1 {
+    padding-top: 30px;
+    color: #dedede;
+    font-family: "Poppins", sans-serif;
+}
+section.intro .top-text {
+    position: relative;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-left: 50px;
+    padding: 4px 5px;
+    z-index: 1;
+}
+section.intro .top-text button {
+    height: 35px;
+    border: none;
+    border-radius: 100px;
+    gap: 5px;
+    padding: 4px 10px 4px 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(.8px, 1px);
+}
+section.intro .top-text button h4 {
+    color: #6e6e6e;
+    font-family: "Bahnschrift", sans-serif;
+    margin: 0;
+    padding: 0;
+    font-size: .9em;
+    /* border: 2px solid red; */
+    text-align: center;
+}
+section.intro .top-text button img {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    translate: -2px 0;
+    border-radius: 50px;
+    /* border: 2px solid red; */
+
+}
+section.intro .welcome .text p {
+    font-family: "Playfair Display", serif;
+    font-size: 1.7em;
+    color: #9c9c9c;
+}
+
+section.intro .top-text::before, section.intro .top-text::after {
+    content: "";
+    position: absolute;
+    width: 81%;
+    height: 41px;
+    translate: -2.4px .71px;
+    border-radius: 40px;
+    background-image: conic-gradient(from var(--angle), rgb(40, 40, 254), rgb(254, 46, 46), rgb(158, 5, 158), cyan, rgb(40, 40, 254));
+    animation: spin 5s linear infinite;
+    z-index: -1;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes spin {
+    from {
+        --angle: 0deg;
+    }
+    to {
+        --angle: 360deg;
+    }
+}
+section.intro .top-text::before {
+    filter: blur(12px);
+    opacity: .8;
+}
+
+section.intro .myimg img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    left: 65%;
+    top: 50px;
+    border: 4px solid #fff;
+    transition: all 0.3s ease;
+}
+section.intro .myimg:hover img {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    box-shadow: 0 0 15px #444;
+}
+
+.about-me button {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin: 40px 0 20px 40px;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(to right,rgba(106, 106, 215, 0.824), rgb(234, 58, 234));
+    transition: all 0.3s ease;
+}
+.about-me button:nth-of-type(1) img {
+    width: 15px;
+    height: 20px;
+    margin-left: 4px;
+    transition: all 0.3s ease;
+}
+.about-me button:nth-of-type(2) img {
+    width: 15px;
+    height: 20px;
+    margin-left: 4px;
+    transition: all 0.1s ease;
+}
+.about-me button:nth-of-type(1):hover img {
+    margin-left: 6px;
+    transition: all 0.1s ease;
+    transform: translate(3px, 0);
+}
+.about-me button:nth-of-type(2):hover img {
+    /* margin-left: 6px; */
+    transition: all 0.1s ease;
+    transform: scale(1.2);
+}
+.about-me button:nth-of-type(1):hover {
+    cursor: pointer;
+    transform: translateY(-2px);
+    transition: all 0.1s ease;
+}
+
+.about-me button:nth-of-type(2) {
+    background: #f5f5f5;
+    border: 1px solid silver;
+}
+.about-me button:nth-of-type(2) img {
+    width: 15px;
+    height: 15px;
+    margin-right: 6px;
+    transition: all 0.3s ease;
+}
+.about-me button:nth-of-type(2):hover {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+section .reach-me {
+    width: 50%;
+    /* border: 2px solid steelblue; */
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding-top: 20px;
+    margin-left: 40px;
+}
+section .reach-me a img {
+    width: 30px;
+    height: 30px;
+}
+section.about {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+section.about h1{
+    width: 100%;
+    /* border: 2px solid red; */
+    font-family: "Playfair Display", serif;
+    color: rgb(1, 87, 199);
+    font-weight: 700;
+    font-size: 3em;
+    text-align: center;
+    padding-bottom: 0;
+    margin:70px 10% 10px 0;
+}
+section.about p{
+    width: 100%;
+    /* border: 2px solid red; */
+    margin-top: 0;
+    padding: 10px 40px;
+    font-size: 1.8em;
+    line-height: 1.2em;
+    text-align: center;
+    color: #333;
+}
+
+.my-story {
+    /* border: 2px solid red; */
+    background-color: #fff;
+    width: 70%;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 8px rgba(34, 34, 34, 0.1), -5px -5px 8px rgba(34, 34, 34, 0.1);
+}
+.my-story h3 {
+    font-family: "Playfair Display", serif;
+    color: rgb(1, 87, 199);
+    font-weight: 700;
+    font-size: 1.5em;
+    padding-top: 30px;
+    padding-left: 10px;
+    padding-bottom: 0;
+    margin: 0px 0 10px 20px;
+}
+.my-story p {
+    padding: 30px;
+    padding-top: 10px;
+    padding-bottom: 40px;
+    font-size: .9em;
+    color: #333;
+    font-family: "Poppins", sans-serif;
+}
+.skills {
+    background-color: #fff;
+    width: 70%;
+    border-radius: 15px;
+    box-shadow: 5px 5px 8px rgba(34, 34, 34, 0.1), -5px -5px 8px rgba(34, 34, 34, 0.1);
+    padding-bottom: 40px;
+    margin-bottom: 40px;    
+}
+.skills h3 {
+    font-family: "Playfair Display", serif;
+    color: rgb(1, 87, 199);
+    font-weight: 700;
+    font-size: 1.5em;
+    padding-top: 30px;
+    padding-left: 10px;
+    padding-bottom: 0;
+    margin: 0px 0 10px 20px;
+}
+.skills .btn {
+    /* border: 2px solid red; */
+    /* margin-top: 10px; */
+    font-size: 1.02em;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.skills .btn button {
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: #444;
+    padding: 8px 20px;
+    background-color: rgb(221, 221, 221);
+    border-radius: 20px;
+    margin-top: 10px;
+    border: none;
+    margin-right: 10px;
+}
+
+.hobies {
+    /* border: 2px solid red; */
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.hobies div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #fff;
+    transition: all 0.4s ease;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 1px 1px 5px rgba(34, 34, 34, 0.1);
+}
+.hobies div:nth-of-type(1):hover,
+.hobies div:nth-of-type(3):hover {
+    box-shadow: 3px 3px 10px rgba(34, 34, 34, 0.2);
+    transform: translate(-5px, -5px);
+    transition: all 0.4s ease;
+}
+.hobies div:nth-of-type(2):hover,
+.hobies div:nth-of-type(4):hover {
+    box-shadow: -3px -3px 10px rgba(34, 34, 34, 0.2);
+    transform: translate(5px, -5px);
+    transition: all 0.4s ease;
+}
+
+.hobies div h4 {
+    /* border: 2px solid red; */
+    font-family: "Playfair Display", serif;
+    color: rgb(1, 87, 199);
+    font-weight: 700;
+    font-size: 1.2em;
+    margin-right: 10px;
+    padding-bottom: 10px;
+}
+.hobies div p {
+    font-family: "Poppins", sans-serif;
+    color: #666;
+    font-weight: 500;
+    padding: 10px 0;
+}
+.hobies div img {
+    margin-right: 10px;
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+main section.blog-posts {
+    /* border: 2px solid red; */
+    margin-top: 100px;
+    text-align: center;
+}
+main section.blog-posts h1 {
+    font-family: "Playfair Display", serif;
+    color: rgb(1, 87, 199);
+    font-weight: 700;
+    font-size: 3em;
+    padding-bottom: 0;
+    margin-bottom: 10px;
+}
+main section.blog-posts p {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+main .my-journey {
+    /* border: 2px solid red; */
+    padding: 30px 30px;
+    margin-bottom: 40px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 5px 5px 8px rgba(34, 34, 34, 0.1), -5px -5px 8px rgba(34, 34, 34, 0.1);
+}
+
+
+main .my-journey .btn {
+    border-radius: 8px;
+    border: none;
+    /* border: 2px solid red; */
+    color: #fff;
+    font-size: 1em;
+    margin: 15px 0 15px 0;
+}
+main .my-journey .btn button {
+    border: none;
+    padding: 5px 15px;
+    margin: 0 20px 0 0;
+    border-radius: 100px;
+    background-color: #d7d7d7;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #444;
+}
+main .my-journey .btn button:nth-of-type(1),
+main .my-journey .btn button:nth-of-type(3) {
+    background-color: rgb(245, 169, 148);
+}
+
+main .my-journey button {
+    display: inline-flex;
+    text-align: center;
+    align-items: center;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 7px;
+    background-color: rgb(245, 169, 148);
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #444;
+    transition: all .2s ease;
+}
+main .my-journey button:hover {
+    background-color: rgb(249, 128, 128);
+    cursor: pointer;
+    color: #333;
+}
+main .my-journey button img {
+    width: 15px;
+    height: 20px;
+    padding-left: 2px;
+    margin-left: 4px;
+}
+main .my-journey button span {
+    margin-top: 2px;
+}
+
+main .my-journey h2 {
+    font-family: "Playfair Display", serif;
+    color: rgb(1, 87, 199);
+    font-weight: 700;
+    font-size: 2em;
+    padding-bottom: 0;
+    margin-bottom: 10px;
+}
+main .my-journey p.p1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 1em;
+    color: #333;
+}
+main .my-journey .date-time {
+    width: 50%;
+    padding: 10px 0 10px 0;
+    margin: 10px 0 20px 0;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+}
+main .my-journey .date-time span, p.p2 {
+    font-family: "Poppins", sans-serif;
+    font-size: .9em;
+    font-style: normal;
+    color: #666;
+    font-weight: 500;
+    margin-right: 40px;
+}
+main .my-journey .date-time img {
+    width: 20px;
+    height: 20px;
+    margin-right: 7px;
+}
+
+
+main .my-journey .featured-article {
+    /* border: 2px solid red; */
+    border-radius: 10px;
+    background-color: rgb(246, 205, 198);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px; 
+}
+main .my-journey .featured-article img {
+    width: 70px;
+    height: 70px;
+    margin-top: 30px;
+}
+
+main .my-journey .featured-article h3 {
+    font-family: "Playfair Display", serif;
+    color: #666;
+    font-weight: 700;
+    font-size: 1.5em;
+    padding-top: 20px;
+    padding-left: 10px;
+    padding-bottom: 0;
+    margin: 10px 0 10px 0;
+    text-align: center;
+}
+main .my-journey .featured-article p {
+    padding: 10px 20px 40px 20px;
+    font-size: .9em;
+    color: #666;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+
+main .posts {
+    margin-top: 40px;
+    /* border: 2px solid red; */
+    /* border-radius: 10px; */
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    /* padding: 30px 30px; */
+    margin-bottom: 40px;
+}
+
+.posts div.main {
+    /* border: 1px solid blue; */
+    background-color: #fff;
+    padding: 5px 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 5px 5px 8px rgba(34, 34, 34, 0.1), -5px -5px 8px rgba(34, 34, 34, 0.1);
+}
+
+.posts .top {
+    margin-top: 4px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid red; */
+}
+
+.main .top .read {
+    margin: 0;
+    padding: 5px;
+    display: flex;
+    gap: 7px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.posts .read p {
+    margin-right: 0;
+}
+
+.posts .top img {
+    width: 20px;
+    height: 20px;
+}
+
+.posts .top h4 {
+    /* display: inline-block; */
+    padding: 3px 10px;
+    border-radius: 40px;
+    background-color: #bebbbb;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    color: #333;
+    font-size: .8em;
+}
+
+.posts div h2 {
+    font-family: "Playfair Display", sans-serif;
+    color: rgb(1, 87, 199);
+    font-size: 1.2em;
+    padding: 15px 0;
+}
+
+/* .posts div.content {
+    border: 1px solid green;
+} */
+
+.posts div p {
+    font-family: "Poppins", sans-serif;
+    font-size: .9em;
+    color: #6e6e6e;
+}
+
+div.btns {
+    /* border: 2px solid red; */
+    display: flex;
+    margin: 10px 0 20px 0;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btns .date-i {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+div.btns button {
+    padding: 7px 10px;
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    color: rgb(238, 70, 40);
+    font-size: .9em;
+    border: none;
+    border-radius: 40px;
+    /* background-color: rgb(250, 130, 108); */
+    transition: all .1s ease;
+}
+
+div.btns img {
+    width: 20px;
+    height: 20px;
+}
+div.btns span {
+    margin-left: 5px;
+    font-family: "Poppins", sans-serif;
+    font-size: .9em;
+    color: #666;
+    font-weight: 500;
+}
+
+div.btns button:hover {
+    cursor: pointer;
+    background-color: rgb(255, 147, 129);
+    color: #fff;
+}
+
+.view-all {
+    margin-top: 20px;
+    border: 1px solid silver;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #414040;
+    font-family: "Poppins", serif;
+    font-weight: 500;
+    font-size: 1.3em;
+    transition: all .1s ease;
+}
+.view-all:hover {
+    cursor: pointer;
+    background-color: rgb(255, 147, 129);
+    color: #fff;
+}
+
+main section.lets-connect {
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+main section.lets-connect h1 {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 3em;
+    color: rgb(1, 87, 199);
+    padding: 0 0 10px 0;
+
+}
+main section.lets-connect p {
+    font-family: "Playfair Display", serif;
+    font-size: 1.3em;
+    color: #444;
+    text-align: center;
+    line-height: 1.6;
+}
+.messaging {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 40px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin-top: 40px;
+    box-shadow: 5px 5px 8px rgba(34, 34, 34, 0.1), -5px -5px 8px rgba(34, 34, 34, 0.1);
+
+}
+
+.messaging h3 {
+    padding-bottom: 20px;
+    font-size: 2em;
+    font-family: "Playfair Display", serif;
+    font-weight: 500;
+    color: rgb(1, 87, 199);
+}
+form {
+    display: flex;
+    flex-direction: column;
+    /* border: 2px solid red; */
+    padding: 5px;
+}
+form .naming {
+    /* border: 2px solid red; */
+    display: flex;
+    /* justify-content: center; */
+    gap: 20px;
+}
+
+.input {
+    /* border: 1px solid green; */
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.input label {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #444;
+    margin-left: 3px;
+}
+.input input {
+    outline: none;
+    border: 1px solid silver;
+    border-radius: 7px;
+    padding: 10px 10px;
+    margin-top: 5px;
+    background-color: rgb(246, 246, 246);
+    font-size: .9em;
+    transition: all .2s ease;
+}
+.input input:focus {
+    background-color: #fff;
+    box-shadow: 1px 1px 4px rgb(249, 128, 128), -1px -1px 4px rgb(249, 128, 128);
+
+
+}
+
+
+
+form label {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #444;
+    margin-left: 3px;
+    margin-top: 10px;
+}
+form input {
+    outline: none;
+    border: 1px solid silver;
+    border-radius: 7px;
+    padding: 10px 10px;
+    margin: 5px 3px 10px 3px;
+    background-color: rgb(246, 246, 246);
+    font-family: "Poppins", sans-serif;
+    font-size: .9em;
+    transition: all .2s ease;
+}
+form input:focus {
+    background-color: #fff;
+    box-shadow: 1px 1px 4px rgb(249, 128, 128), -1px -1px 4px rgb(249, 128, 128);
+
+}
+/* form input[name="message"] {
+    border: 2px solid silver;
+    border-radius: 7px;
+    padding: 5px 10px;
+    margin-top: 5px;
+    background-color: rgb(223, 221, 221);
+    font-size: 1em;
+    border: 2px solid red;
+    height: 150px;
+    text-align: start;
+} */
+form textarea {
+    outline: none;
+    border: 1px solid silver;
+    border-radius: 7px;
+    padding: 5px 10px;
+    margin-top: 5px;
+    background-color: rgb(246, 246, 246);
+    font-size: .9em;
+    margin-bottom: 10px;  
+    font-family: "Poppins", sans-serif;
+
+}
+form textarea:focus {
+    box-shadow: 1px 1px 4px rgb(249, 128, 128), -1px -1px 4px rgb(249, 128, 128);
+    background-color: #fff;
+}
+
+form button[type="submit"] {
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(245, 169, 148);
+    padding: 10px 0;
+    font-size: 16px;
+    margin-top: 15px;
+    transition: all .2s ease;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+form button[type="submit"]:hover {
+    background-color: rgb(249, 128, 128);
+    cursor: pointer;
+}
+form button[type="submit"] p {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-right: 10px;
+}
+form button[type="submit"] img {
+    width: 20px;
+    height: 20px;
+}
+
+.email-me {
+    /* border: 2px solid red; */
+    background-color: #fff;
+    margin: 60px 0 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px rgba(34, 34, 34, 0.1), -5px -5px 8px rgba(34, 34, 34, 0.1);
+}
+.email-me p.p2 {
+    font-size: 1em;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #666;
+
+}
+
+.email-me div {
+    border-radius: 10px;
+    /* border: 1px solid green; */
+    display: flex;
+    align-items: start;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px 0;
+    transition: all 0.3s ease;
+}
+.email-me div:hover {
+    background-color: rgb(240, 240, 240);
+    transition: all 0.3s ease;
+}
+.email-me h4 {
+    font-family: "Playfair Display", serif;
+    color: rgb(1, 87, 199);
+    font-size: 1.3em;
+    margin: 3px 0 0 0;
+}
+.email-me div a p {
+    font-size: .9em;
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    margin: 0;
+    color: #666;
+}
+
+
+.email-me div img {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+    margin-left: 10px;
+}
+.email-me div a {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: start;
+    align-items: self-start;
+    text-align: left;
+    text-decoration: none;
+    font-size: .9em;
+    font-weight: 600;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+section.lets-connect .follow-me {
+    /* border: 2px solid red; */
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    padding: 20px 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px rgba(34, 34, 34, 0.1), -5px -5px 8px rgba(34, 34, 34, 0.1);
+
+}
+
+.follow-me h2 {
+    color: rgb(1, 87, 199);
+    font-size: 2em;
+    font-weight: 600;
+    margin: 10px 20px;
+
+}
+
+.follow-me div {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    /* border: 1px solid green; */
+    margin: 5px 10px;
+    padding: 10px 5px;
+    border-radius: 10px;
+    align-items: center;
+    padding-left: 20px;
+    transition: all 0.3s ease;
+}
+.follow-me div:hover {
+    background-color: rgb(240, 240, 240);
+    transition: all 0.3s ease;
+}
+.follow-me div a {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: self-start;
+    text-align: left;
+    /* border: 1px solid; */
+    text-decoration: none;
+    margin-left: 15px;
+    font-family: "Poppins", sans-serif;
+    font-size: .9em;
+}
+.follow-me div img {
+    width: 50px;
+    height: 50px;
+}
+.follow-me div a h4 {
+    color: #444;
+    font-size: 1.2em;
+    margin: 3px 0 0 0;
+}
+
+.follow-me div a p {
+    color: #6e6e6e;
+    font-weight: 500;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+
+
+/* FOOTER */
+
+
+footer {
+    margin-top: 50px;
+    background-color: rgba(2, 11, 33, 0.891);
+    color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+footer .about-me {
+    display: flex;
+    align-items: flex-start;
+    padding: 20px 40px;
+    gap: 150px;
+}
+
+footer .about-me div {
+   /* border: 2px solid red; */
+   font-family: "Playfair Display", serif;
+}
+footer .about-me div h4 {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+    color: #f5f3f3;
+    font-weight: 600;
+}
+footer .about-me div h2 {
+    font-size: 1.6em;
+    margin-bottom: 20px;
+    color: #f5f3f3;
+    font-weight: 600;
+}
+footer .about-me div p {
+    font-size: 1.1em;
+    color: #bab7b7;
+    line-height: 1.2em;
+}
+footer .about-me .sec-1 {
+    width: 40%;
+}
+footer .about-me .sec-2 ul li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+footer .about-me .sec-3 ul li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+footer .about-me .sec-2 ul li a {
+    text-decoration: none;
+    color: #a19e9e;
+    font-size: 1.1em;
+    font-family: "Poppins", serif;
+    transition: color 0.3s ease;
+    margin-left: 10px;
+}
+footer .about-me .sec-3 ul li a {
+    text-decoration: none;
+    color: #bab7b7;
+    font-size: 1.1em;
+    font-family: "Poppins", serif;
+    transition: color 0.3s ease;
+}
+footer .about-me ul li a:hover {
+    color: rgb(255, 166, 128);
+    transition: color 0.3s ease;
+    border-bottom: 1px solid rgb(255, 166, 128);
+}
+
+
+footer .copy-rights {
+    margin: 0 40px 0 40px;
+    font-family: "Roboto", serif;
+    color: #d9d5d5;
+    border-top: 2px solid silver;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 1.1em; 
+}
+footer .copy-rights h3 {
+    font-size: 1.2em;
+    font-family: "Playfair Display", serif;
+    margin: 10px 0 8px 0;
+}
+footer .copy-rights p {
+    font-size: .9em;
+    font-family: "Playfair Display", serif;
+}
